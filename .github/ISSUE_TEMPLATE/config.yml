@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: mailto:leeked@gmail.com
+    about: Do not open public issues for security vulnerabilities. Email us directly.
+  - name: Documentation
+    url: https://filamentphp.com/plugins/leek-decision-tables
+    about: Check the README for usage and configuration docs.

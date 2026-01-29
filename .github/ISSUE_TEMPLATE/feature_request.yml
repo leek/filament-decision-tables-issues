@@ -1,0 +1,45 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please describe the problem you're trying to solve.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem are you trying to solve? What's the use case?
+      placeholder: "I need to trigger decision tables when..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How do you think this should work?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds you've tried or other approaches?
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      description: Which part of the plugin does this relate to?
+      options:
+        - Triggers
+        - Actions
+        - Decision Table Builder UI
+        - Run History
+        - Multi-tenancy
+        - API / Programmatic Usage
+        - Other
